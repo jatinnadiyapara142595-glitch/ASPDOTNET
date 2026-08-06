@@ -1,0 +1,10 @@
+<asp:Button runat="server"
+    BackColor="DarkBlue"
+    ForeColor="White"
+    Font-Bold="True"
+    Font-Size="14px" />
+
+<asp:Label runat="server"
+    ForeColor="Green"
+    Font-Size="18px"
+    Font-Bold="True" />
